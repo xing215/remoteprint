@@ -1,0 +1,11 @@
+{
+  "watch": ["src"],
+  "ext": "ts,js",
+  "ignore": [
+    "src/db/users.json",
+    "src/db/rooms.json",
+    "src/db/files.json",
+    "src/db/*.json"
+  ],
+  "exec": "tsx src/index.ts"
+}

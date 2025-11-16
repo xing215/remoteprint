@@ -1,0 +1,9 @@
+packages:
+  - frontend
+  - backend
+
+ignoredBuiltDependencies:
+  - '@prisma/client'
+  - '@prisma/engines'
+  - better-sqlite3
+  - prisma
